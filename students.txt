@@ -1,0 +1,12 @@
+UG,S201,Saurab,saurab@aibm.edu.au,IT,3.7,-,0,ACTIVE
+UG,S202,Dipto,dipto@aibm.edu.au,IT,3.4,-,0,ACTIVE
+UG,S203,Siddique,siddique@aibm.edu.au,IT,3.1,-,0,ACTIVE
+PG,S204,Rohan,rohan@aibm.edu.au,IT,3.8,AI,0,ACTIVE
+UG,S205,Brijesh,brijesh@aibm.edu.au,Business,2.9,-,0,ACTIVE
+UG,S101,Alice,alice@aibm.edu.au,IT,3.6,-,8,ACTIVE
+UG,S102,Bob,bob@aibm.edu.au,Business,2.9,-,-4,ACTIVE
+PG,S103,Chen,chen@aibm.edu.au,IT,3.8,NLP,-8,ACTIVE
+UG,S104,Dina,dina@aibm.edu.au,IT,3.2,-,0,ACTIVE
+UG,S105,Evan,evan@aibm.edu.au,Business,3.4,-,2,ACTIVE
+UG,S106,Fiona,fiona@aibm.edu.au,Business,3.0,-,0,ACTIVE
+UG,S107,George,george@aibm.edu.au,IT,2.5,-,0,ACTIVE
